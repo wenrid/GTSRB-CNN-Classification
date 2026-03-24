@@ -1,0 +1,25 @@
+# Dataset GTSRB (trop lourd pour GitHub)
+GTSRB/
+*.ppm
+
+# Modèles entraînés
+Models/*.pth
+Models/*.pt
+Models/*.h5
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environnement virtuel
+venv/
+env/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
