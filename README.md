@@ -120,7 +120,7 @@ Dense(43) → Softmax
 
 ## 👨‍🎓 Contexte Académique
 
-Projet réalisé dans le cadre du cours de **Deep Learning** — IFI-VNU (Institut de la Francophonie pour l'Informatique), Promotion 26.
+Projet réalisé dans le cadre du cours de **Deep Learning** — IS-VNU, Promotion 28.
 
 ---
 
